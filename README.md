@@ -17,10 +17,10 @@
 
 ## 3. Technologies Used
 
-- Language: Python
-- Libraries / Frameworks: Streamlit/GROQ
-- Tools: GROQ AI
-
+- *Javascript*
+- *HTML*
+- *CSS*
+- Framework: *Bootstrap*
 ## 4. How to Run
 
 1. Download or clone this repository.
@@ -49,9 +49,9 @@ What was difficult?
 
 ## 7. What I Learned
 
-- I learned how to use GROQ AI API and GROQ key in my code, fix bug when ai toggle doesn't work, and use ai API in many ways.
-- I improved my understanding of using ai API and streamlit in my code.
-- I learned that ai API key is important in this code because without it, everything that uses ai doesn't work.
+-
+-  
+- 
 
 ## 8. Future Improvements
 
