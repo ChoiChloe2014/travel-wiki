@@ -42,10 +42,12 @@ uv run streamlit run streamlit_app.py
 ## 6. Challenges and Solutions
 
 **Challenge:**
-What was difficult? 
-- 
+What was difficult?   
+- I used a template from Bootstrap. The code was very long and because it was HTML, it was hard to change to a form I wanted. For example, to change one thing, you had to change the whole element, and if I only changed one line, that wouldn't make my homepage to work.
 
-**Solution:**
+**Solution:**  
+- I was aware of changing even one thing, and I always went back and wrote again if there was a bug.
+
 
 ## 7. What I Learned
 
